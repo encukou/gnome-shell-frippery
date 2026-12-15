@@ -1408,7 +1408,7 @@ export default class BottomPanelExtension extends Extension {
 
                 let children = [];
                 for (let i = 0; i < ncols; ++i) {
-                    children[i] = new St.BoxLayout({ vertical: true });
+                    children[i] = new St.BoxLayout({ orientation: Clutter.Orientation.VERTICAL });
                     this._list.add_child(children[i]);
                 }
 
